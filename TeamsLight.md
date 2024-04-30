@@ -1,0 +1,1 @@
+TeamsLight provides additional features for Microsoft Teams, it helps to organize your chats with customized category,download and backup chat in local disk or PDF file
